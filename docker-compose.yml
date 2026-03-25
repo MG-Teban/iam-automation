@@ -1,0 +1,13 @@
+services:
+  agente-azure-ad:
+    build: .
+    image: iam-agente-azure-ad
+    container_name: iam-azure-ad
+    # Cargar credenciales desde el .env del host (nunca se copia al contenedor)
+    env_file:
+      - .env
+    volumes:
+      # Carpeta donde el usuario pone sus CSV y donde se guardan los logs
+      - ./data:/app/data
+    # Comando por defecto — sobreescribir con: docker compose run agente-azure-ad --csv data/empleados.csv
+    command: ["--help"]

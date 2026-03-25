@@ -1,0 +1,20 @@
+# Credenciales — NUNCA subir al repo
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Logs
+*.log
+logs/
+
+# Real data and logs (keep the folder with .gitkeep)
+data/*.csv
+data/*.log
+!data/.gitkeep

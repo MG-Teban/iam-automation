@@ -1,0 +1,4 @@
+first_name,last_name,email,department,job_title,start_date,type
+John,Smith,,Technology,Developer,2026-04-01,onboarding
+Mary,Johnson,,Human Resources,HR Analyst,2026-04-01,onboarding
+Charles,Brown,c.brown@company.com,Finance,Accountant,2026-03-25,offboarding
